@@ -1,4 +1,5 @@
 
+// == Web Familia: mantenimiento simulado ==
 
 (function () {
     'use strict';
@@ -8,7 +9,7 @@
     if (document.getElementById('maintenance-demo')) return;
 
     function mostrarMantenimiento() {
-        if (!document.body) {
+        if (!document.body || !document.head) {
             setTimeout(mostrarMantenimiento, 100);
             return;
         }
@@ -18,10 +19,15 @@
 
         overlay.innerHTML = `
             <div class="maintenance-card">
-                <div class="maintenance-icon">🔧</div>
+
+                <img
+                    src="https://portal.edu.gva.es/03001647/wp-content/uploads/sites/852/2023/05/webfamilia-logo-trans-300x300.png"
+                    alt="Web Familia"
+                    class="maintenance-logo"
+                >
 
                 <div class="maintenance-tag">
-                    AVISO DE MANTENIMIENTO 
+                    AVISO DE MANTENIMIENTO · SIMULACIÓN
                 </div>
 
                 <h1>Estamos trabajando en la web</h1>
@@ -42,24 +48,26 @@
                 <div class="maintenance-footer">
                     Generalitat Valenciana
                 </div>
-            </div>
-        `;
 
-        overlay.style.cssText = `
-            position: fixed;
-            inset: 0;
-            z-index: 2147483647;
-            background: #f3f5f8;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 20px;
-            font-family: Arial, sans-serif;
+            </div>
         `;
 
         const style = document.createElement('style');
 
         style.textContent = `
+            #maintenance-demo {
+                position: fixed;
+                inset: 0;
+                z-index: 2147483647;
+                background: #f3f5f8;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 20px;
+                font-family: Arial, sans-serif;
+                box-sizing: border-box;
+            }
+
             .maintenance-card {
                 background: white;
                 width: 100%;
@@ -69,10 +77,13 @@
                 text-align: center;
                 box-shadow: 0 8px 35px rgba(0,0,0,.08);
                 color: #303846;
+                box-sizing: border-box;
             }
 
-            .maintenance-icon {
-                font-size: 48px;
+            .maintenance-logo {
+                width: 100px;
+                height: 100px;
+                object-fit: contain;
                 margin-bottom: 20px;
             }
 
@@ -105,6 +116,16 @@
             .maintenance-footer {
                 font-size: 13px;
                 color: #64748b;
+            }
+
+            @media (max-width: 480px) {
+                .maintenance-card {
+                    padding: 35px 22px;
+                }
+
+                .maintenance-card h1 {
+                    font-size: 23px;
+                }
             }
         `;
 
