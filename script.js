@@ -1,30 +1,30 @@
+
 (function () {
-  'use strict';
+    'use strict';
 
-  console.log('Prueba de script remoto desde GitHub cargada correctamente');
+    // Evitar duplicados
+    if (document.getElementById('github-test')) return;
 
-  if (document.getElementById('badge-prueba-github')) return;
+    const cartel = document.createElement('div');
 
-  const badge = document.createElement('div');
-  badge.id = 'badge-prueba-github';
-  badge.textContent = 'JS remoto activo';
+    cartel.id = 'github-test';
+    cartel.textContent = 'JS REMOTO ACTIVO 🚀';
 
-  Object.assign(badge.style, {
-    position: 'fixed',
-    bottom: '12px',
-    right: '12px',
-    backgroundColor: '#111827',
-    color: '#ffffff',
-    padding: '6px 12px',
-    borderRadius: '8px',
-    fontSize: '12px',
-    fontFamily: 'system-ui, -apple-system, sans-serif',
-    zIndex: '999999',
-    pointerEvents: 'none',
-    opacity: '0.9'
-  });
+    cartel.style.cssText = `
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #00c853;
+        color: white;
+        padding: 18px 25px;
+        font-size: 20px;
+        font-weight: bold;
+        border-radius: 12px;
+        z-index: 2147483647;
+        box-shadow: 0 4px 15px rgba(0,0,0,.3);
+    `;
 
-  if (document.body) {
-    document.body.appendChild(badge);
-  }
+    document.body.appendChild(cartel);
+
+    console.log('¡JavaScript de GitHub ejecutado correctamente!');
 })();
