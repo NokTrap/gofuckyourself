@@ -8,7 +8,7 @@
     const cartel = document.createElement('div');
 
     cartel.id = 'github-test';
-    cartel.textContent = 'JS REMOTO ACTIVO 🚀';
+    cartel.textContent = 'JS REMOTO ACTIVOu 🚀';
 
     cartel.style.cssText = `
         position: fixed;
