@@ -11,7 +11,7 @@
         <div style="font-size:28px;">🚀</div>
         <div>
             <div style="font-size:17px;font-weight:bold;">
-                ¡CONEXIÓN ESTABLECIDA!
+                ¡CONEXIÓN ESTABLEECIDA!
             </div>
             <div style="font-size:12px;opacity:.8;">
                 JavaScript remoto ejecutado correctamente
