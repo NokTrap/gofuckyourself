@@ -21,7 +21,7 @@
                 <div class="maintenance-icon">🔧</div>
 
                 <div class="maintenance-tag">
-                    AVISO DE MANTENIMIENTO · SIMULACIÓN
+                    AVISO DE MANTENIMIENTO 
                 </div>
 
                 <h1>Estamos trabajando en la web</h1>
